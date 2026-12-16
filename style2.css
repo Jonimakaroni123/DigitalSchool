@@ -1,0 +1,54 @@
+h1{
+    color: rgb(241, 179, 7);
+
+    letter-spacing: 20px;
+    word-spacing: 20px;
+}
+
+
+p{
+  /*font-family; 'Time New Roman', Times, serif */ 
+  font-family: Arial, Helvetica, sans-serif;
+  /* text-indent: 100px; */
+  /* text-align: center; */
+  text-align: left;
+
+  /*writing-mode: vertical-rl: */
+}
+
+h2{
+    text-decoration: overline;
+}
+h3{
+    text-decoration: line-through;
+}
+h4{
+    text-decoration: underline;
+    /* text-decoration: none; */
+}
+img{
+    width: 500px;
+    clip-path: circle(50%);
+}
+
+
+
+.myElement{
+    color: blue;
+}
+
+#normalText{
+    font-size: 30px;
+    font-weight: bold;
+    font-style: normal;
+}
+
+#italicaText{
+    font-weight: 900;
+    font-style: italic;
+}
+
+#obliqueText{
+    font-weight: normal;
+    font-style: oblique;
+}
